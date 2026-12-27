@@ -5,7 +5,7 @@
 
 I lead technology at [DentRead](https://dentread.app), where we build software that reads dental X-rays, with support from public funding programs in Chile. I've spent several years building and maintaining production systems for the public and private sectors. I also develop my own products from Santiago, Chile.
 
-[LinkedIn](https://www.linkedin.com/in/haroldo-vivallo) · [dentread.app](https://dentread.app) · [dentistavirtual.cl](https://www.dentistavirtual.cl)
+[hvivallo.com](https://hvivallo.com) · [LinkedIn](https://www.linkedin.com/in/haroldo-vivallo) · [dentread.app](https://dentread.app) · [dentistavirtual.cl](https://www.dentistavirtual.cl)
 
 ## Selected work
 
