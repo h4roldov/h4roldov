@@ -1,66 +1,39 @@
-## Hi there 👋  
-I’m Haroldo Vivallo.
+<picture>
+  <source media="(max-width: 600px)" srcset="img/banner-m.webp">
+  <img src="img/banner.webp" width="100%" alt="Haroldo Vivallo. Software engineer, MSc in Artificial Intelligence. CTO at DentRead.">
+</picture>
 
-### Background
-I’m a Software Engineer based in Chile, with an MSc in Artificial Intelligence. I’ve spent several years building and maintaining production systems for both public and private sectors. I’m currently CTO at DentRead, where we’re developing an AI-powered dental radiograph analysis platform with support from public funding programs in Chile.
+I lead technology at [DentRead](https://dentread.app), where we build software that reads dental X-rays, with support from public funding programs in Chile. I've spent several years building and maintaining production systems for the public and private sectors. I also develop my own products from Santiago, Chile.
 
-That experience shaped how I approach software: reliability over novelty, clarity over cleverness, and systems designed to survive real-world constraints.
+[LinkedIn](https://www.linkedin.com/in/haroldo-vivallo) · [dentread.app](https://dentread.app) · [dentistavirtual.cl](https://www.dentistavirtual.cl)
 
----
+## Selected work
 
-### Main Stack Over the Years
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonaws&logoColor=white)
+<p>
+  <a href="https://dentread.app"><img src="img/dentread.webp" width="49%" alt="DentRead: a dental X-ray, original on the left and with each structure coloured on the right"></a>
+  <a href="https://www.dentistavirtual.cl"><img src="img/dentista-virtual.webp" width="49%" alt="Dentista Virtual: a 3D view of a patient's teeth"></a>
+  <a href="https://santiago-en-bicicleta.pages.dev"><img src="img/recorre-chile.webp" width="49%" alt="Recorre Chile: La Moneda palace in the 3D model of Santiago"></a>
+  <img src="img/autovideo.webp" width="49%" alt="Autovideo: the approval screen for a video before it is published">
+</p>
 
----
+**[DentRead](https://dentread.app)**: marks enamel, dentin, pulp, bone, fillings and possible cavities on bitewing X-rays. The model is trained on local data, and the diagnosis stays with the dentist.
 
-### Current Projects
+**[Dentista Virtual](https://www.dentistavirtual.cl)**: a dental record that belongs to the patient. It organises X-rays, treatments and quotes, explains them in plain words, and connects people with licensed dentists.
 
-<table align="center" style="border-collapse: collapse;">
-  <tr>
-    <td align="center" width="33%" style="border: 1px solid #ddd; padding: 16px;">
-      <h4>DentRead</h4>
-      <p>AI-powered dental radiograph analysis</p>
-      <a href="https://dentread.app">
-        <img src="https://img.shields.io/badge/Visit-dentread.app-0A2540?style=for-the-badge" />
-      </a>
-    </td>
-    <td align="center" width="33%" style="border: 1px solid #ddd; padding: 16px;">
-      <h4>Keyvo</h4>
-      <p>Secure password and secret sharing</p>
-      <a href="https://keyvo.link">
-        <img src="https://img.shields.io/badge/Visit-keyvo.link-111111?style=for-the-badge" />
-      </a>
-    </td>
-    <td align="center" width="33%" style="border: 1px solid #ddd; padding: 16px;">
-      <h4>Noledg</h4>
-      <p>Minimalist notes and knowledge system</p>
-      <a href="https://noledg.com">
-        <img src="https://img.shields.io/badge/Visit-noledg.com-5A67D8?style=for-the-badge" />
-      </a>
-    </td>
-  </tr>
-</table>
+**[Recorre Chile](https://santiago-en-bicicleta.pages.dev)**: Santiago in the browser, by bike, by metro or from the air. It has 168,665 buildings and 41,914 street segments, built with open data and WebGL.
 
+**Autovideo**: manages several video channels, from scripts and thumbnails to publishing on YouTube, Instagram and Facebook. An agent can prepare the work through MCP, and a person approves it before it goes out. Private access.
 
----
+**Brainmax**: an iPhone app with short daily lessons on the topics you choose. In development.
 
-### Current Focus
-My work has gradually shifted toward AI-native development, where LLMs are part of the execution layer rather than an add-on.
+**Softory**: websites and systems for small businesses, created and edited through a chat. In development.
 
-I’m currently exploring context engineering, product discovery with AI support, and better ways of understanding user intent and translating it into software requirements. I’m also studying Anthropic courses on AI Fluency and Claude Code, along with ISO IEC 42001 and related AI governance topics.
+<sub>App screens use sample data.</sub>
 
-I’m still in an exploratory phase, testing ideas and approaches rather than claiming definitive answers.
+## Technology
 
----
+Python, TypeScript, PostgreSQL, Docker, AWS and Cloudflare Workers.
 
-Previously, limited time and gaps in specific technologies often left personal projects unfinished. Working with Claude Code as a development and reasoning environment has made it easier to move forward, revisit ideas, and actually ship things without losing technical judgment.
+I currently work on products where language models are part of the execution layer, and I'm studying ISO/IEC 42001 and AI governance.
 
----
-
-### AI Assistance
-AI was used to assist with structure and wording.  
-Final content and intent are my own.
+Open source: [dotclaude](https://github.com/h4roldov/dotclaude), a Python toolkit to create, validate and audit Claude Code configuration.
