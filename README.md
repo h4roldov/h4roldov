@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="img/banner-m.webp">
-  <img src="img/banner.webp" width="100%" alt="Haroldo Vivallo. Software engineer, MSc in Artificial Intelligence. CTO at DentRead.">
+  <source media="(max-width: 600px)" srcset="img/header-m.webp">
+  <img src="img/header.webp" width="100%" alt="Haroldo Vivallo. Software engineer, MSc in Artificial Intelligence. CTO at DentRead.">
 </picture>
 
 I lead technology at [DentRead](https://dentread.app), where we build software that reads dental X-rays, with support from public funding programs in Chile. I've spent several years building and maintaining production systems for the public and private sectors. I also develop my own products from Santiago, Chile.
@@ -11,7 +11,7 @@ I lead technology at [DentRead](https://dentread.app), where we build software t
 
 ### DentRead
 
-<a href="https://dentread.app"><img src="img/dentread.webp" align="right" width="340" alt="A bitewing X-ray next to the same image with enamel, dentin, pulp, fillings and a possible cavity coloured"></a>
+<a href="https://dentread.app"><img src="img/dentread.webp" align="right" width="30%" alt="A bitewing X-ray next to the same image with enamel, dentin, pulp, fillings and a possible cavity coloured"></a>
 
 Dental X-ray analysis for clinics · CTO · [dentread.app](https://dentread.app)
 
@@ -25,7 +25,7 @@ Early cavities are easy to miss on an X-ray. DentRead separates each structure i
 
 ### Dentista Virtual
 
-<a href="https://www.dentistavirtual.cl"><img src="img/dentista-virtual.webp" align="right" width="340" alt="A 3D view of a patient’s teeth, coloured by status, with a list of the three that need attention"></a>
+<a href="https://www.dentistavirtual.cl"><img src="img/dentista-virtual.webp" align="right" width="30%" alt="A 3D view of a patient’s teeth, coloured by status, with a list of the three that need attention"></a>
 
 A dental record that belongs to the patient · [dentistavirtual.cl](https://www.dentistavirtual.cl)
 
@@ -39,7 +39,7 @@ Each clinic keeps its own record, so patients rarely have their full history. He
 
 ### Recorre Chile
 
-<a href="https://santiago-en-bicicleta.pages.dev"><img src="img/recorre-chile.webp" align="right" width="340" alt="Four places in the 3D model of Santiago: La Moneda, Costanera Center, Cerro San Cristóbal and Nueva York street"></a>
+<a href="https://santiago-en-bicicleta.pages.dev"><img src="img/recorre-chile.webp" align="right" width="30%" alt="Four places in the 3D model of Santiago: La Moneda, Costanera Center, Cerro San Cristóbal and Nueva York street"></a>
 
 Chilean cities in the browser · [Open Santiago](https://santiago-en-bicicleta.pages.dev)
 
@@ -52,7 +52,7 @@ A 3D model of Santiago to explore by bike, by metro or from the air, with nothin
 
 ### Autovideo
 
-<img src="img/autovideo.webp" align="right" width="340" alt="The approval screen: video, thumbnail, title options, description and publishing date">
+<img src="img/autovideo.webp" align="right" width="30%" alt="The approval screen: video, thumbnail, title options, description and publishing date">
 
 Several video channels, managed from one place · Private access
 
@@ -67,7 +67,7 @@ It covers the full path of a video: idea, script, thumbnail, calendar, publishin
 
 ### Softory
 
-<img src="img/softory.webp" align="right" width="340" alt="A chat with suggested changes next to the bakery website being edited">
+<img src="img/softory.webp" align="right" width="30%" alt="A chat with suggested changes next to the bakery website being edited">
 
 Websites and systems for small businesses, made through a chat · In development
 
@@ -80,7 +80,7 @@ The owner describes the business and gets a working site. Later changes are requ
 
 ### Brainmax
 
-<img src="img/brainmax.webp" align="right" width="340" alt="Three lessons: inflation, black holes and chiaroscuro">
+<img src="img/brainmax.webp" align="right" width="30%" alt="Three lessons: inflation, black holes and chiaroscuro">
 
 An iPhone app for learning a bit of everything · In development
 
