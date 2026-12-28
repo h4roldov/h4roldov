@@ -39,9 +39,9 @@ Each clinic keeps its own record, so patients rarely have their full history. He
 
 ### Recorre Chile
 
-<a href="https://santiago-en-bicicleta.pages.dev"><img src="img/recorre-chile.webp" align="right" width="30%" alt="Four places in the 3D model of Santiago: La Moneda, Costanera Center, Cerro San Cristóbal and Nueva York street"></a>
+<a href="https://recorrechile.cl"><img src="img/recorre-chile.webp" align="right" width="30%" alt="Four places in the 3D model of Santiago: La Moneda, Costanera Center, Cerro San Cristóbal and Nueva York street"></a>
 
-Chilean cities in the browser · [Open Santiago](https://santiago-en-bicicleta.pages.dev)
+Chilean cities in the browser · [recorrechile.cl](https://recorrechile.cl)
 
 A 3D model of Santiago to explore by bike, by metro or from the air, with nothing to install.
 
