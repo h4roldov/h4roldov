@@ -78,16 +78,17 @@ The owner describes the business and gets a working site. Later changes are requ
 
 <br clear="both">
 
-### Brainmax
+### Brainmaxing
 
-<img src="img/brainmax.webp" align="right" width="30%" alt="Three lessons: inflation, black holes and chiaroscuro">
+<a href="https://brainmaxing.app"><img src="img/brainmax.webp" align="right" width="30%" alt="Three lessons: inflation, black holes and chiaroscuro"></a>
 
-An iPhone app for learning a bit of everything · In development
+An iPhone app for learning a bit of everything · In development · [brainmaxing.app](https://brainmaxing.app)
 
-You choose your topics and get a short session each day.
+You choose from 24 subjects and get a short session each day. The website has a small demo to try.
 
 - Each term starts with a simple idea and an everyday comparison.
 - From there you can see why it happens, what it connects to and how to use it in a conversation.
+- You can also practise out loud. Speech is transcribed on the phone and the audio is never sent anywhere.
 
 <br clear="both">
 
